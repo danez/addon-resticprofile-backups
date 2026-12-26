@@ -1,3 +1,7 @@
+# 3.0.41
+
+- Update `ghcr.io/toeverything/affine` from 0.27.4 to 0.27.5 (#222)
+
 # 3.0.40
 
 - Fix missing custom AI endpoints by making the native AI runtime use self-hosted mode and the app's `config.json` (#217).

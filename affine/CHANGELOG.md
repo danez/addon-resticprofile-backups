@@ -1,3 +1,7 @@
+# 3.0.42
+
+- Update `ghcr.io/hassio-addons/debian-base` from 9.6.0 to 9.7.0 (#226)
+
 # 3.0.41
 
 - Update `ghcr.io/toeverything/affine` from 0.27.4 to 0.27.5 (#222)

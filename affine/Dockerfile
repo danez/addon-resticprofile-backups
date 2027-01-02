@@ -20,7 +20,7 @@ EOF
 
 FROM node:22.24.0-trixie-slim@sha256:45721e27b64d8e502e2f73c1662ecc4ec1e21da6c750402cbff7b508b4e42298 AS node
 
-FROM ghcr.io/hassio-addons/debian-base:9.6.0@sha256:d33ea7a92d8d59a654658eb6d1ec9a312f09e80448417f55a494182707393339
+FROM ghcr.io/hassio-addons/debian-base:9.7.0@sha256:d77044029ed08e5d62d9f6b081d6a537edf61d2a431905305fdc0548df85ae1b
 
 # NODE
 COPY --from=node /usr/local /usr/local

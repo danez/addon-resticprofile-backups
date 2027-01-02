@@ -1,4 +1,4 @@
-FROM ghcr.io/hassio-addons/base:22.0.1@sha256:77bd98ec1300ff6f23ddd35856b57bcc99d692c66a9200456cc5dbf3c46ce944
+FROM ghcr.io/hassio-addons/base:22.1.0@sha256:12efac251f2377a6737681f937b537b1b56a3a08bfadbe08a0f02e06b8479d96
 
 # Copy root filesystem
 COPY rootfs /

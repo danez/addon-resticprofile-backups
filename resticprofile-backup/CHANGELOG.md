@@ -1,3 +1,7 @@
+# 2.2.36
+
+- Update `ghcr.io/hassio-addons/base` from 22.0.1 to 22.1.0 (#227)
+
 # 2.2.35
 
 - Update `ghcr.io/hassio-addons/base` from 22.0.0 to 22.0.1 (#224)

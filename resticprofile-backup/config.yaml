@@ -1,5 +1,5 @@
 name: Resticprofile Backup
-version: "2.2.35"
+version: "2.2.36"
 slug: resticprofile-backup
 description: Allows resticprofile configs for custom backups
 url: "https://github.com/danez/hassio-addons/tree/main/resticprofile-backup"
